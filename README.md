@@ -1,47 +1,135 @@
-# Svelte + TS + Vite
+# SHA-256 Hash
 
-This template should help get you started developing with Svelte and TypeScript in Vite.
+(Generate SHA-256 hash of your GitHub username here)
 
-## Recommended IDE Setup
+Example:
+b3f3d0d4e5a8e8c6d2a0e8f1a9e1d2c4c3e9b1f0d9c7e8f1a2b3c4d5e6f7g8h
 
-[VS Code](https://code.visualstudio.com/) + [Svelte](https://marketplace.visualstudio.com/items?itemName=svelte.svelte-vscode).
+---
 
-## Need an official Svelte framework?
+# Notes App – Frontend Internship Assignment
 
-Check out [SvelteKit](https://github.com/sveltejs/kit#readme), which is also powered by Vite. Deploy anywhere with its serverless-first approach and adapt to various platforms, with out of the box support for TypeScript, SCSS, and Less, and easily-added support for mdsvex, GraphQL, PostCSS, Tailwind CSS, and more.
+## Live Demo
 
-## Technical considerations
+Deployed App:
+https://your-vercel-link.vercel.app
 
-**Why use this over SvelteKit?**
+GitHub Repository:
+https://github.com/USERNAME/notes-app
 
-- It brings its own routing solution which might not be preferable for some users.
-- It is first and foremost a framework that just happens to use Vite under the hood, not a Vite app.
+---
 
-This template contains as little as possible to get started with Vite + TypeScript + Svelte, while taking into account the developer experience with regards to HMR and intellisense. It demonstrates capabilities on par with the other `create-vite` templates and is a good starting point for beginners dipping their toes into a Vite + Svelte project.
+## Overview
 
-Should you later need the extended capabilities and extensibility provided by SvelteKit, the template has been structured similarly to SvelteKit so that it is easy to migrate.
+This project is a Notes Management web application built using **Svelte**, **TypeScript**, and **TailwindCSS**. The application allows users to create, view, search, and delete notes while interacting with a REST API built using MockAPI.
 
-**Why `global.d.ts` instead of `compilerOptions.types` inside `jsconfig.json` or `tsconfig.json`?**
+The goal of this project was to demonstrate frontend development skills including component-based design, API integration, responsive UI design, and clean code organization.
 
-Setting `compilerOptions.types` shuts out all other types not explicitly listed in the configuration. Using triple-slash references keeps the default TypeScript setting of accepting type information from the entire workspace, while also adding `svelte` and `vite/client` type information.
+---
 
-**Why include `.vscode/extensions.json`?**
+## Features Implemented
 
-Other templates indirectly recommend extensions via the README, but this file allows VS Code to prompt the user to install the recommended extension upon opening the project.
+* View notes from API
+* Create new notes
+* Delete notes
+* Search notes by title
+* Dark mode toggle
+* Responsive layout
+* API integration using Fetch API
+* Component-based architecture
 
-**Why enable `allowJs` in the TS template?**
+---
 
-While `allowJs: false` would indeed prevent the use of `.js` files in the project, it does not prevent the use of JavaScript syntax in `.svelte` files. In addition, it would force `checkJs: false`, bringing the worst of both worlds: not being able to guarantee the entire codebase is TypeScript, and also having worse typechecking for the existing JavaScript. In addition, there are valid use cases in which a mixed codebase may be relevant.
+## Additional Feature
 
-**Why is HMR not preserving my local component state?**
+I implemented a **search functionality** that allows users to filter notes by title in real time. This improves usability when the number of notes grows and helps users quickly find the information they need.
 
-HMR state preservation comes with a number of gotchas! It has been disabled by default in both `svelte-hmr` and `@sveltejs/vite-plugin-svelte` due to its often surprising behavior. You can read the details [here](https://github.com/rixo/svelte-hmr#svelte-hmr).
+---
 
-If you have state that's important to retain within a component, consider creating an external store which would not be replaced by HMR.
+## Tech Stack
 
-```ts
-// store.ts
-// An extremely simple external store
-import { writable } from 'svelte/store'
-export default writable(0)
-```
+* Svelte
+* TypeScript
+* TailwindCSS
+* Fetch API
+* MockAPI
+
+---
+
+## Project Structure
+
+src
+
+* components
+* api
+* App.svelte
+* main.ts
+
+---
+
+## How to Run the Project
+
+1. Clone the repository
+
+git clone https://github.com/USERNAME/notes-app.git
+
+2. Navigate to the project folder
+
+cd notes-app
+
+3. Install dependencies
+
+npm install
+
+4. Start development server
+
+npm run dev
+
+5. Open in browser
+
+http://localhost:5173
+
+---
+
+## Deployment
+
+The project is deployed using Vercel.
+
+Steps:
+
+1. Push project to GitHub
+2. Import repository into Vercel
+3. Deploy project
+4. Vercel automatically builds and hosts the application
+
+---
+
+## Approach
+
+My approach to this assignment was to first design a simple but scalable structure. I focused on building core functionality such as fetching notes from the API and implementing CRUD operations. After ensuring the API integration worked correctly, I added UI features like search and dark mode to improve usability.
+
+I also ensured the codebase remained organized by separating API logic and UI components.
+
+---
+
+## Trade-offs and Assumptions
+
+Due to time constraints, some advanced features like offline synchronization and undo delete functionality were not fully implemented. However, the current architecture allows these features to be added easily in the future.
+
+---
+
+## Additional Dependencies
+
+The project mainly relies on Svelte and TailwindCSS for UI development. No heavy additional libraries were added to keep the project lightweight and maintainable.
+
+---
+
+## Future Improvements
+
+If I had more time, I would add:
+
+* Pagination or infinite scroll
+* Offline synchronization
+* Undo delete functionality
+* Improved animations and UI transitions
+* Keyboard shortcuts for faster workflows
